@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="ur">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gadget Store | Mobile, Watches & Airbuds</title>
+    <style>
+        /* Base Styles */
+        * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+        body { background-color: #f4f7f6; color: #333; line-height: 1.6; }
+        header { background: #111; color: #fff; padding: 20px; text-align: center; position: sticky; top: 0; z-index: 100; }
+        header h1 { font-size: 24px; color: #00dfc4; }
+        
+        /* Hero Banner */
+        .hero { background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('https://images.unsplash.com/photo-1546868871-7041f2a55e12?w=1200') no-repeat center center/cover; height: 300px; color: white; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; padding: 20px; }
+        .hero h2 { font-size: 32px; margin-bottom: 10px; }
+        
+        /* Main Container & Grid */
+        .container { max-width: 1200px; margin: 30px auto; padding: 0 20px; }
+        .section-title { text-align: center; margin-bottom: 30px; font-size: 28px; position: relative; }
+        .section-title::after { content: ''; display: block; width: 50px; height: 3px; background: #00dfc4; margin: 10px auto 0; }
+        
+        .products-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 25px; }
+        
+        /* Product Card */
+        .card { background: white; border-radius: 10px; overflow: hidden; box-shadow: 0 4px 15px rgba(0,0,0,0.1); transition: transform 0.3s; display: flex; flex-direction: column; justify-content: space-between; }
+        .card:hover { transform: translateY(-5px); }
+        .card img { width: 100%; height: 230px; object-fit: cover; }
+        .card-content { padding: 20px; text-align: center; }
+        .card-title { font-size: 20px; margin-bottom: 10px; color: #111; }
+        .card-price { font-size: 18px; color: #00bfa5; font-weight: bold; margin-bottom: 15px; }
+        .card-desc { font-size: 14px; color: #666; margin-bottom: 20px; }
+        
+        /* WhatsApp Button */
+        .btn-buy { display: inline-block; background: #25D366; color: white; padding: 10px 20px; text-decoration: none; border-radius: 25px; font-weight: bold; transition: background 0.3s; }
+        .btn-buy:hover { background: #20ba5a; }
+        
+        /* Footer */
+        footer { background: #111; color: white; text-align: center; padding: 20px; margin-top: 5px; font-size: 14px; }
+        footer span { color: #00dfc4; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Gadget Zone</h1>
+        <p>Best Quality Mobiles, Watches & Airbuds</p>
+    </header>
+
+    <div class="hero">
+        <h2>Premium Tech Gadgets</h2>
+        <p>Hamari website par payen sab se behtareen prices</p>
+    </div>
+
+    <div class="container">
+        <h3 class="section-title">Our Best Products</h3>
+        
+        <div class="products-grid">
+            
+            <!-- Product 1: Smart Watch -->
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1546868871-7041f2a55e12?w=500" alt="Smart Watch">
+                <div class="card-content">
+                    <h4 class="card-title">Y20 Ultra Smart Watch</h4>
+                    <p class="card-price">Rs. 3,500</p>
+                    <p class="card-desc">Full touch screen, heart rate monitor, aur 7 din ka battery backup.</p>
+                    <!-- Apni details ke sath niche WhatsApp link change karein -->
+                    <a href="https://wa.me/923001234567?text=Mujhe%20Y20%20Smart%20Watch%20chahiye" class="btn-buy" target="_blank">WhatsApp Par Order Karen</a>
+                </div>
+            </div>
+
+            <!-- Product 2: Airbuds -->
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1590658268037-6bf12165a8df?w=500" alt="Airbuds">
+                <div class="card-content">
+                    <h4 class="card-title">Pro 2 Wireless Airbuds</h4>
+                    <p class="card-price">Rs. 2,800</p>
+                    <p class="card-desc">Extra bass, touch controls aur long lasting battery timing ke sath.</p>
+                    <a href="https://wa.me/923001234567?text=Mujhe%20Pro%202%20Airbuds%20chahiye" class="btn-buy" target="_blank">WhatsApp Par Order Karen</a>
+                </div>
+            </div>
+
+            <!-- Product 3: Headphones -->
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=500" alt="Headphones">
+                <div class="card-content">
+                    <h4 class="card-title">Wireless Gaming Headphone</h4>
+                    <p class="card-price">Rs. 4,500</p>
+                    <p class="card-desc">Super noise cancellation aur gaming ke liye zero delay sound.</p>
+                    <a href="https://wa.me/923226112474?text=Mujhe%20Gaming%20Headphone%20chahiye" class="btn-buy" target="_blank">WhatsApp Par Order Karen</a>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Gadget Zone. All Rights Reserved. Made with <span>❤️</span></p>
+    </footer>
+
+</body>
+</html>
